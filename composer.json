@@ -1,0 +1,37 @@
+{
+    "name": "urlcv/url-cleaner",
+    "description": "Strip tracking parameters from any URL — UTM, fbclid, gclid, LinkedIn, Instagram and more. Powers the free URL Cleaner tool at urlcv.com.",
+    "type": "library",
+    "license": "MIT",
+    "keywords": ["url", "tracking", "utm", "privacy", "clean-url", "fbclid", "gclid", "recruitment"],
+    "homepage": "https://urlcv.com/tools/url-cleaner",
+    "authors": [
+        {
+            "name": "URLCV",
+            "homepage": "https://urlcv.com"
+        }
+    ],
+    "require": {
+        "php": "^8.1"
+    },
+    "suggest": {
+        "illuminate/support": "Required for Laravel integration (Blade views)"
+    },
+    "autoload": {
+        "psr-4": {
+            "URLCV\\UrlCleaner\\": "src/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "URLCV\\UrlCleaner\\Laravel\\UrlCleanerServiceProvider"
+            ]
+        }
+    },
+    "config": {
+        "optimize-autoloader": true,
+        "sort-packages": true
+    },
+    "minimum-stability": "stable"
+}
